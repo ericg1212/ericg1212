@@ -18,12 +18,12 @@ Data Engineer building audit-ready pipelines for healthcare and finance: **deter
 
 #### [Denied: Healthcare Claims Intelligence Pipeline](https://github.com/ericg1212/healthcare-claims-pipeline)
 
-> Classifies 257K denied claims by root cause — systematic denials vs. documentation failures — where the remediation path differs fundamentally for each.
+> Sorts 257K denied claims into systematic denials with a defined upstream fix vs. the default CARC 16 bucket — where the remediation path differs for each.
 
 | | |
 |:--|:--|
 | **Stack** | Synthea FHIR R4 · Python · Snowflake (RAW → staging → mart) · dbt · Dagster |
-| **Scale** | 495K total claims · 51.9% denial rate · $1.2M+ recoverable · 12 dbt models · 73 tests |
+| **Scale** | 495K total claims · 51.9% denial rate · $1.2M+ systematic denied amount · 12 dbt models · 73 tests |
 | **RWE** | T2D/CKD cohort · 104 patients · 54.8% metformin utilization |
 
 #### [Cleared: Agentic RCM Prevention Pipeline](https://github.com/ericg1212/agentic-rcm-pipeline)
@@ -48,7 +48,7 @@ Data Engineer building audit-ready pipelines for healthcare and finance: **deter
 
 #### [AI Builder Premium — Sharpe Ratio Analysis](https://github.com/ericg1212/sharpe-premium-pipeline)
 
-> Proprietary AI builders generate a **+92.0% Sharpe ratio premium** over third-party integrators (Spearman ρ = +0.800, p ≈ 0.005) across 10 major tech stocks — visualized in an interactive Power BI dashboard.
+> Proprietary AI builders generate a **+92.0% Sharpe ratio premium** over third-party integrators (directional) across 10 major tech stocks — visualized in an interactive Power BI dashboard.
 
 | | |
 |:--|:--|
