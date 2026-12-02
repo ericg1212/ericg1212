@@ -10,11 +10,21 @@
 
 ---
 
-Data Engineer building audit-ready pipelines for healthcare and finance: **deterministic controls for payment integrity, with errors intercepted upstream**. **Denied** sorts 257K denied claims into systematic rules ($1.2M+ denied amount, modeled) and a default bucket. **Cleared** stops denials pre-submission: an NCCI-style rules gate resolves ~85% of claims before any LLM call, model scoring measured at $0.0119 per claim, with a 10% holdout. **Trust but Verify** dual-validates AI-enriched records so every routing decision is explainable. Snowflake · dbt · Dagster · Kafka · Airflow · AWS.
+Data Engineer with extensive production data experience across healthcare and finance. I build audit-ready pipelines in Python, SQL, Snowflake, and dbt, with deterministic controls that catch claim errors before submission, backed by 500+ automated tests across the four systems below. Earlier, at Siemens, I ran the financial ETL behind month-end reporting and cut it from 4-6 hours to 30 minutes.
 
 ---
 
 > Denied classifies denials retrospectively &nbsp;→&nbsp; Cleared prevents them in real time &nbsp;→&nbsp; Trust but Verify governs the AI that touches the records
+
+#### [Cleared: Agentic RCM Prevention Pipeline](https://github.com/ericg1212/agentic-rcm-pipeline)
+
+> Intercepts claims before submission instead of analyzing denials after the fact — a deterministic NCCI gate plus LLM tool-use prevent the two largest denial root causes at the source.
+
+| | |
+|:--|:--|
+| **Stack** | Apache Kafka (KRaft) · LLM tool-use · Snowflake · dbt · Python |
+| **Design** | NCCI gate (~85% cleared without LLM) · 3-condition auto-correct gate (confidence ≥ 0.92 + charge ≤ $500) · drift monitor (>20% → kill-switch) |
+| **Proof** | 10% holdout control arm · intervention vs. control lift · $0.0119/claim measured live · 284 tests · CI green |
 
 #### [Denied: Healthcare Claims Intelligence Pipeline](https://github.com/ericg1212/healthcare-claims-pipeline)
 
@@ -26,16 +36,6 @@ Data Engineer building audit-ready pipelines for healthcare and finance: **deter
 | **Scale** | 495K total claims · 51.9% denial rate · $1.2M+ systematic denied amount · 12 dbt models · 73 tests |
 | **RWE** | T2D/CKD cohort · 104 patients · 54.8% metformin utilization |
 
-#### [Cleared: Agentic RCM Prevention Pipeline](https://github.com/ericg1212/agentic-rcm-pipeline)
-
-> Intercepts claims before submission instead of analyzing denials after the fact — a deterministic NCCI gate plus LLM tool-use prevent the two largest denial root causes at the source.
-
-| | |
-|:--|:--|
-| **Stack** | Apache Kafka (KRaft) · LLM tool-use · Snowflake · dbt · Python |
-| **Design** | NCCI gate (~85% cleared without LLM) · 3-condition auto-correct gate (confidence ≥ 0.92 + charge ≤ $500) · drift monitor (>20% → kill-switch) |
-| **Proof** | 10% holdout control arm · provable intervention vs. control lift · $0.0119/claim live-validated · ~12,600× ROI · 284 tests · CI green |
-
 #### [Trust but Verify: Clinical AI Governance Engine](https://github.com/ericg1212/ai-healthcare-pipeline)
 
 > Dual-validation AI governance — LLM enrichment cross-validated by a deterministic rules engine. Every record routes to Gold (trusted) or Review (explainable reason). No black-box outputs.
@@ -44,7 +44,7 @@ Data Engineer building audit-ready pipelines for healthcare and finance: **deter
 |:--|:--|
 | **Stack** | FHIR R4 · Python · Snowflake · dbt · Dagster · LLM API · Pydantic |
 | **Design** | LLM-as-Judge blind audit · prompt caching · confidence threshold routing |
-| **Data** | 226 patients · 25,958 clinical records · 6 enrichment categories · 6 rules engine domains |
+| **Data** | 226 patients · 25,958 source rows · 6 enrichment categories · 6 rules engine domains |
 
 #### [AI Builder Premium — Sharpe Ratio Analysis](https://github.com/ericg1212/sharpe-premium-pipeline)
 
