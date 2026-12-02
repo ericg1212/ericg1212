@@ -46,7 +46,7 @@ Data Engineer with extensive production data experience across healthcare and fi
 | **Design** | LLM-as-Judge blind audit · prompt caching · confidence threshold routing |
 | **Data** | 226 patients · 25,958 source rows · 6 enrichment categories · 6 rules engine domains |
 
-#### [AI Builder Premium — Sharpe Ratio Analysis](https://github.com/ericg1212/sharpe-premium-pipeline)
+#### [Sharpe Premium: Own the Model, Own the Returns](https://github.com/ericg1212/sharpe-premium-pipeline)
 
 > Proprietary AI builders generate a **+92.0% Sharpe ratio premium** over third-party integrators (directional) across 10 major tech stocks — visualized in an interactive Power BI dashboard.
 
