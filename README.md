@@ -22,9 +22,9 @@ Data Engineer with extensive production data experience across healthcare and fi
 
 | | |
 |:--|:--|
-| **Stack** | Apache Kafka (KRaft) · LLM tool-use · Snowflake · dbt · Python |
-| **Design** | NCCI gate (~85% cleared without LLM) · 3-condition auto-correct gate (confidence ≥ 0.92 + charge ≤ $500) · drift monitor (>20% → kill-switch) |
-| **Proof** | 10% holdout control arm · intervention vs. control lift · $0.0119/claim measured live · 294 tests · CI green |
+| **Stack** | Apache Kafka (KRaft) · LLM tool-use · dbt · DuckDB · Python |
+| **Design** | NCCI gate (~85% cleared without LLM) · 3-condition auto-correct gate (confidence ≥ 0.92 + charge ≤ $500) · drift monitor (significant >20% drift → kill-switch) |
+| **Proof** | 10% holdout control arm · intervention vs. control lift · $0.0119/claim measured live · 306 tests · CI green |
 
 #### [Denied: Healthcare Claims Intelligence Pipeline](https://github.com/ericg1212/healthcare-claims-pipeline)
 
