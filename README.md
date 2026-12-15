@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Eric B. Grynspan, Data Engineer who owns the pipeline end to end: healthcare claims and financial data, production since 2017." width="100%" />
+<img src="assets/banner.png" alt="Eric B. Grynspan, Data Engineer who owns the pipeline end to end: healthcare and financial data, production since 2017." width="100%" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Eric%20Grynspan-0A66C2?style=flat-square)](https://www.linkedin.com/in/ericgrynspan/) [![Site](https://img.shields.io/badge/Site-ericg1212.github.io-1f2937?style=flat-square)](https://ericg1212.github.io/)
 
@@ -8,16 +8,17 @@
 
 ---
 
-I own data pipelines end to end, from ingestion through controls, tests, and monitoring, and I've worked with production data since 2017 across healthcare claims and finance. At Siemens I ran the financial ETL behind month-end reporting and cut it from 4-6 hours to 30 minutes.
+I own data pipelines end to end, from ingestion through controls, tests, and monitoring, and I've worked with production data since 2017 across healthcare and finance. At Siemens I ran the financial ETL behind month-end reporting and cut it from 4-6 hours to 30 minutes.
 
 ### How I work
 
 | | |
 |:--|:--|
-| **Controls before models** | A deterministic rules gate clears ~85% of claims with no LLM call; the model handles only ambiguous and high-value cases |
-| **Measured, not claimed** | 10% holdout control arm · $0.0119 per claim measured live · 600+ automated tests · CI + CodeQL on every repo |
-| **Audit-ready by default** | Every automated action cites its governing rule; every AI-enriched record routes to Gold or Review with a stated reason |
-| **Owned end to end** | Sole engineer on all four pipelines below: design, build, tests, deployment, and monitoring |
+| **Deterministic first, AI where it earns its cost** | Rules resolve ~85% of claims with no model call; the LLM takes only the ambiguous and high-value cases, at $0.0119 per claim measured live |
+| **Impact proven against a control** | A 10% holdout arm measures lift against a baseline instead of asserting it; drift monitoring trips a kill-switch when results degrade |
+| **Audit-ready by design** | Every automated action records the rule behind it; every AI output is cross-checked and routed to trusted or review with a stated reason |
+| **Production discipline** | 600+ automated tests · CI and CodeQL on every repo · idempotent MERGE loads · dead-letter queue with durable quarantine |
+| **End-to-end ownership** | Design, build, testing, deployment, and monitoring on all four pipelines below |
 
 ---
 
