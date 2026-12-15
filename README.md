@@ -4,13 +4,13 @@
 
 **Healthcare &amp; Fintech &nbsp;|&nbsp; New York, NY**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eric%20Grynspan-0A66C2?style=flat-square)](https://www.linkedin.com/in/ericgrynspan/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eric%20Grynspan-0A66C2?style=flat-square)](https://www.linkedin.com/in/ericgrynspan/) [![Site](https://img.shields.io/badge/Site-ericg1212.github.io-1f2937?style=flat-square)](https://ericg1212.github.io/)
 
 </div>
 
 ---
 
-Data Engineer with extensive production data experience across healthcare and finance. I build audit-ready pipelines in Python, SQL, Snowflake, and dbt, with deterministic controls that catch claim errors before submission, backed by 500+ automated tests across the four systems below. Earlier, at Siemens, I ran the financial ETL behind month-end reporting and cut it from 4-6 hours to 30 minutes.
+Data Engineer with extensive production data experience across healthcare and finance. I build audit-ready pipelines in Python, SQL, Snowflake, and dbt, with deterministic controls that catch claim errors before submission, backed by 600+ automated tests across the four systems below. Earlier, at Siemens, I ran the financial ETL behind month-end reporting and cut it from 4-6 hours to 30 minutes.
 
 ---
 
@@ -23,7 +23,7 @@ Data Engineer with extensive production data experience across healthcare and fi
 | | |
 |:--|:--|
 | **Stack** | Apache Kafka (KRaft) · LLM tool-use · Snowflake · dbt · Dagster · Python |
-| **Design** | NCCI gate (~85% cleared without LLM) · 3-condition auto-correct gate (confidence ≥ 0.92 + charge ≤ $500) · drift monitor (significant >20% drift → kill-switch) |
+| **Result** | A rules gate clears ~85% of claims with no LLM call; Claude tool-use handles the rest and every action is audit-logged |
 | **Proof** | 10% holdout control arm · intervention vs. control lift · $0.0119/claim measured live · 316 tests · CI green |
 
 #### [Denied: Healthcare Claims Intelligence Pipeline](https://github.com/ericg1212/healthcare-claims-pipeline)
