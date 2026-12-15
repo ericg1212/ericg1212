@@ -8,9 +8,20 @@
 
 ---
 
-I own data pipelines end to end, from ingestion through controls, tests, and monitoring. I've worked with production data since 2017 across healthcare claims and finance. At Siemens I ran the financial ETL behind month-end reporting and cut it from 4-6 hours to 30 minutes. Today I'm the sole engineer on the four public pipelines below: 600+ automated tests, with deterministic controls that catch claim errors before submission.
+I own data pipelines end to end, from ingestion through controls, tests, and monitoring, and I've worked with production data since 2017 across healthcare claims and finance. At Siemens I ran the financial ETL behind month-end reporting and cut it from 4-6 hours to 30 minutes.
+
+### How I work
+
+| | |
+|:--|:--|
+| **Controls before models** | A deterministic rules gate clears ~85% of claims with no LLM call; the model only sees the ambiguous cases |
+| **Measured, not claimed** | 10% holdout control arm · $0.0119 per claim measured live · 600+ automated tests · CI + CodeQL on every repo |
+| **Audit-ready by default** | Every automated action cites its governing rule; every AI-enriched record routes to Gold or Review with a stated reason |
+| **Owned end to end** | Sole engineer on all four pipelines below: design, build, tests, deployment, and monitoring |
 
 ---
+
+### Selected work
 
 <table>
 <tr>
