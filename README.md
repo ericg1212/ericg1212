@@ -24,6 +24,8 @@ I build data pipelines from ingestion through controls, tests, and monitoring, w
 
 ### Selected work
 
+![Three projects, one claim lifecycle: Cleared before submission, Denied after a denial, Trust but Verify wherever AI touches data](assets/series.png)
+
 <table>
 <tr>
 <td width="50%"><a href="https://github.com/ericg1212/agentic-rcm-pipeline"><img src="assets/cleared.png" alt="Cleared: stops claim denials before submission" /></a></td>
