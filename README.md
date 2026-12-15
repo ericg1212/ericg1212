@@ -1,8 +1,6 @@
 <div align="center">
 
-## Eric Grynspan &nbsp;·&nbsp; Data Engineer
-
-**Healthcare &amp; Fintech &nbsp;|&nbsp; New York, NY**
+<img src="assets/banner.png" alt="Eric Grynspan, Data Engineer: I build data pipelines that catch claim and payment errors before they cost money." width="100%" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Eric%20Grynspan-0A66C2?style=flat-square)](https://www.linkedin.com/in/ericgrynspan/) [![Site](https://img.shields.io/badge/Site-ericg1212.github.io-1f2937?style=flat-square)](https://ericg1212.github.io/)
 
@@ -13,6 +11,17 @@
 Data Engineer with extensive production data experience across healthcare and finance. I build audit-ready pipelines in Python, SQL, Snowflake, and dbt, with deterministic controls that catch claim errors before submission, backed by 600+ automated tests across the four systems below. Earlier, at Siemens, I ran the financial ETL behind month-end reporting and cut it from 4-6 hours to 30 minutes.
 
 ---
+
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/ericg1212/agentic-rcm-pipeline"><img src="assets/cleared.png" alt="Cleared: stops claim denials before submission" /></a></td>
+<td width="50%"><a href="https://github.com/ericg1212/healthcare-claims-pipeline"><img src="assets/denied.png" alt="Denied: finds which denied claims are fixable" /></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/ericg1212/ai-healthcare-pipeline"><img src="assets/trust.png" alt="Trust but Verify: makes AI-enriched clinical records auditable" /></a></td>
+<td width="50%"><a href="https://github.com/ericg1212/sharpe-premium-pipeline"><img src="assets/sharpe.png" alt="Sharpe Premium: AI builders vs AI buyers on risk-adjusted return" /></a></td>
+</tr>
+</table>
 
 > Denied classifies denials retrospectively &nbsp;→&nbsp; Cleared prevents them in real time &nbsp;→&nbsp; Trust but Verify governs the AI that touches the records
 
@@ -68,10 +77,3 @@ Data Engineer with extensive production data experience across healthcare and fi
 ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 ![Dagster](https://img.shields.io/badge/Dagster-4F4FE6?style=flat-square)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
