@@ -39,7 +39,7 @@ I own data pipelines end to end, from ingestion through controls, tests, and mon
 
 #### [Cleared: Agentic RCM Prevention Pipeline](https://github.com/ericg1212/agentic-rcm-pipeline)
 
-> Checks claims before submission, so the two largest denial causes are caught at the source rather than worked after the fact.
+> Streams claims through a deterministic rules gate before submission; an LLM handles only the edge cases, and every action is audit-logged with the rule behind it.
 
 | | |
 |:--|:--|
@@ -49,7 +49,7 @@ I own data pipelines end to end, from ingestion through controls, tests, and mon
 
 #### [Denied: Healthcare Claims Intelligence Pipeline](https://github.com/ericg1212/healthcare-claims-pipeline)
 
-> Separates denials that have a defined upstream fix from the default CARC 16 bucket, so each one gets the right remediation path.
+> Separates denials with a fixable upstream cause from the catch-all bucket, so teams fix root causes instead of reworking claims one at a time.
 
 | | |
 |:--|:--|
@@ -59,7 +59,7 @@ I own data pipelines end to end, from ingestion through controls, tests, and mon
 
 #### [Trust but Verify: Clinical AI Governance Engine](https://github.com/ericg1212/ai-healthcare-pipeline)
 
-> Cross-checks LLM enrichment against a deterministic rules engine; every record routes to Gold (trusted) or Review with a stated reason.
+> LLM enrichment is cross-checked by a deterministic rules engine and an LLM-as-Judge blind audit, so no model grades its own work.
 
 | | |
 |:--|:--|
@@ -69,7 +69,7 @@ I own data pipelines end to end, from ingestion through controls, tests, and mon
 
 #### [Sharpe Premium: Own the Model, Own the Returns](https://github.com/ericg1212/sharpe-premium-pipeline)
 
-> In a 10-stock sample, companies building their own AI showed a **+92.0% higher average Sharpe ratio** than third-party integrators (directional).
+> Four Airflow DAGs load market, SEC filing, and macro data into a partitioned S3 lake, queried through Glue and Athena and surfaced in Power BI.
 
 | | |
 |:--|:--|
