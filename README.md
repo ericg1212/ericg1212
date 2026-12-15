@@ -17,7 +17,7 @@ I build data pipelines from ingestion through controls, tests, and monitoring, w
 | **Rules before AI** | Rules resolve ~85% of claims with no model call; the LLM takes only the ambiguous and high-value cases, at $0.0119 per claim measured live |
 | **Measured results** | A 10% holdout arm measures lift against a baseline instead of asserting it; drift monitoring trips a kill-switch when results degrade |
 | **Audit trail** | Every automated action records the rule behind it; every AI output is cross-checked and routed to trusted or review with a stated reason |
-| **Testing and CI** | 600+ automated tests · CI and CodeQL on every repo · idempotent MERGE loads · dead-letter queue with durable quarantine |
+| **Testing and CI** | 700+ automated tests · CI and CodeQL on every repo · idempotent MERGE loads · dead-letter queue with durable quarantine |
 | **End-to-end delivery** | Design, build, testing, deployment, and monitoring on all four pipelines below |
 
 ---
@@ -65,17 +65,17 @@ I build data pipelines from ingestion through controls, tests, and monitoring, w
 
 | | |
 |:--|:--|
-| **Result** | 25,958 source rows across 226 patients · 6 enrichment categories · 6 rules-engine domains |
+| **Result** | 26K source rows across 226 patients · 6 enrichment categories · 13 rule checks |
 | **Proof** | LLM-as-Judge blind audit · confidence-threshold routing · prompt caching |
 | **Stack** | FHIR R4 · Python · Snowflake · dbt · Dagster · LLM API · Pydantic |
 
 #### [Sharpe Premium: Own the Model, Own the Returns](https://github.com/ericg1212/sharpe-premium-pipeline)
 
-> Four Airflow DAGs load market, SEC filing, and macro data into a partitioned S3 lake, queried through Glue and Athena and surfaced in Power BI.
+> Five Airflow DAGs load market, SEC filing, and macro data into a partitioned S3 lake, queried through Glue and Athena and surfaced in Power BI.
 
 | | |
 |:--|:--|
-| **Result** | Four Airflow pipelines feed market prices, SEC 10-K filings, and FRED macro data into a Power BI dashboard |
+| **Result** | Airflow pipelines feed market prices, SEC 10-K filings, and FRED macro data into a Power BI dashboard |
 | **Proof** | 184 pytest tests · moto AWS mocking · GitHub Actions CI/CD · Terraform IaC |
 | **Stack** | Airflow · S3 (Parquet/Snappy) · Glue · Athena · Power BI · Terraform |
 
