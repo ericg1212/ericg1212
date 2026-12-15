@@ -17,7 +17,7 @@ I own data pipelines end to end, from ingestion through controls, tests, and mon
 | **Controls before models** | A deterministic rules gate clears ~85% of claims with no LLM call; the model handles only ambiguous and high-value cases |
 | **Measured, not claimed** | 10% holdout control arm · $0.0119 per claim measured live · 600+ automated tests · CI + CodeQL on every repo |
 | **Audit-ready by default** | Every automated action cites its governing rule; every AI-enriched record routes to Gold or Review with a stated reason |
-| **Owned end to end** | Sole engineer on all four pipelines below: design, build, tests, deployment, and monitoring |
+| **Owned end to end** | Designed, built, tested, deployed, and monitored all four pipelines below |
 
 ---
 
