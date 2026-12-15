@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Eric Grynspan, Data Engineer: I build data pipelines that catch claim and payment errors before they cost money." width="100%" />
+<img src="assets/banner.png" alt="Eric Grynspan, Data Engineer who owns the pipeline end to end: healthcare claims and financial data, production since 2017." width="100%" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Eric%20Grynspan-0A66C2?style=flat-square)](https://www.linkedin.com/in/ericgrynspan/) [![Site](https://img.shields.io/badge/Site-ericg1212.github.io-1f2937?style=flat-square)](https://ericg1212.github.io/)
 
@@ -8,7 +8,7 @@
 
 ---
 
-Data Engineer with extensive production data experience across healthcare and finance. I build audit-ready pipelines in Python, SQL, Snowflake, and dbt, with deterministic controls that catch claim errors before submission, backed by 600+ automated tests across the four systems below. Earlier, at Siemens, I ran the financial ETL behind month-end reporting and cut it from 4-6 hours to 30 minutes.
+I own data pipelines end to end, from ingestion through controls, tests, and monitoring. I've worked with production data since 2017 across healthcare claims and finance. At Siemens I ran the financial ETL behind month-end reporting and cut it from 4-6 hours to 30 minutes. Today I'm the sole engineer on the four public pipelines below: 600+ automated tests, with deterministic controls that catch claim errors before submission.
 
 ---
 
