@@ -23,47 +23,47 @@ Data Engineer with extensive production data experience across healthcare and fi
 </tr>
 </table>
 
-> Denied classifies denials retrospectively &nbsp;→&nbsp; Cleared prevents them in real time &nbsp;→&nbsp; Trust but Verify governs the AI that touches the records
+> Cleared stops denials before submission &nbsp;→&nbsp; Denied finds which past denials are fixable &nbsp;→&nbsp; Trust but Verify governs the AI that touches the records
 
 #### [Cleared: Agentic RCM Prevention Pipeline](https://github.com/ericg1212/agentic-rcm-pipeline)
 
-> Intercepts claims before submission instead of analyzing denials after the fact — a deterministic NCCI gate plus LLM tool-use prevent the two largest denial root causes at the source.
+> Checks claims before submission, so the two largest denial causes are caught at the source rather than worked after the fact.
 
 | | |
 |:--|:--|
-| **Stack** | Apache Kafka (KRaft) · LLM tool-use · Snowflake · dbt · Dagster · Python |
-| **Result** | A rules gate clears ~85% of claims with no LLM call; Claude tool-use handles the rest and every action is audit-logged |
+| **Result** | A deterministic rules gate clears ~85% of claims with no LLM call; Claude tool-use handles the rest, and every action is audit-logged |
 | **Proof** | 10% holdout control arm · intervention vs. control lift · $0.0119/claim measured live · 316 tests · CI green |
+| **Stack** | Apache Kafka (KRaft) · LLM tool-use · Snowflake · dbt · Dagster · Python |
 
 #### [Denied: Healthcare Claims Intelligence Pipeline](https://github.com/ericg1212/healthcare-claims-pipeline)
 
-> Sorts 257K denied claims into systematic denials with a defined upstream fix vs. the default CARC 16 bucket — where the remediation path differs for each.
+> Separates denials that have a defined upstream fix from the default CARC 16 bucket, so each one gets the right remediation path.
 
 | | |
 |:--|:--|
-| **Stack** | Synthea FHIR R4 · Python · Snowflake (RAW → staging → mart) · dbt · Dagster |
-| **Scale** | 495K total claims · 51.9% denial rate · $1.2M+ systematic denied amount · 12 dbt models · 73 tests |
-| **RWE** | T2D/CKD cohort · 104 patients · 54.8% metformin utilization |
+| **Result** | 257K denied claims sorted by cause · $1.2M+ systematic denied amount (modeled) · 51.9% denial rate across 495K claims |
+| **Proof** | 12 dbt models · 73 dbt tests · RAW → staging → mart in Snowflake |
+| **Stack** | Synthea FHIR R4 · Python · Snowflake · dbt · Dagster |
 
 #### [Trust but Verify: Clinical AI Governance Engine](https://github.com/ericg1212/ai-healthcare-pipeline)
 
-> Dual-validation AI governance — LLM enrichment cross-validated by a deterministic rules engine. Every record routes to Gold (trusted) or Review (explainable reason). No black-box outputs.
+> Cross-checks LLM enrichment against a deterministic rules engine; every record routes to Gold (trusted) or Review with a stated reason.
 
 | | |
 |:--|:--|
+| **Result** | 25,958 source rows across 226 patients · 6 enrichment categories · 6 rules-engine domains |
+| **Proof** | LLM-as-Judge blind audit · confidence-threshold routing · prompt caching |
 | **Stack** | FHIR R4 · Python · Snowflake · dbt · Dagster · LLM API · Pydantic |
-| **Design** | LLM-as-Judge blind audit · prompt caching · confidence threshold routing |
-| **Data** | 226 patients · 25,958 source rows · 6 enrichment categories · 6 rules engine domains |
 
 #### [Sharpe Premium: Own the Model, Own the Returns](https://github.com/ericg1212/sharpe-premium-pipeline)
 
-> Proprietary AI builders generate a **+92.0% Sharpe ratio premium** over third-party integrators (directional) across 10 major tech stocks — visualized in an interactive Power BI dashboard.
+> In a 10-stock sample, companies building their own AI showed a **+92.0% higher average Sharpe ratio** than third-party integrators (directional).
 
 | | |
 |:--|:--|
-| **Stack** | Airflow · S3 · Glue · Athena · Power BI · Terraform · GitHub Actions |
-| **Storage** | Hive-partitioned S3 data lake · Parquet/Snappy · Glue catalog · serverless Athena |
-| **Quality** | 184 pytest unit tests · moto AWS mocking · GitHub Actions CI/CD · Terraform IaC |
+| **Result** | Four Airflow pipelines feed market prices, SEC 10-K filings, and FRED macro data into a Power BI dashboard |
+| **Proof** | 184 pytest tests · moto AWS mocking · GitHub Actions CI/CD · Terraform IaC |
+| **Stack** | Airflow · S3 (Parquet/Snappy) · Glue · Athena · Power BI · Terraform |
 
 ---
 
