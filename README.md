@@ -8,7 +8,7 @@
 
 ---
 
-I build data pipelines from ingestion through controls, tests, and monitoring, with production experience across healthcare and finance. At Siemens I ran the financial ETL behind month-end reporting and cut it from 4-6 hours to 30 minutes.
+I build data pipelines from ingestion through controls, tests, and monitoring, with production experience across healthcare and finance. In production, I ran the financial ETL behind month-end reporting and cut it from 4-6 hours to 30 minutes.
 
 ### Engineering highlights
 
