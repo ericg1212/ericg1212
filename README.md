@@ -14,10 +14,11 @@ I own data pipelines end to end, from ingestion through controls, tests, and mon
 
 | | |
 |:--|:--|
-| **Controls before models** | A deterministic rules gate clears ~85% of claims with no LLM call; the model handles only ambiguous and high-value cases |
-| **Measured, not claimed** | 10% holdout control arm · $0.0119 per claim measured live · 600+ automated tests · CI + CodeQL on every repo |
-| **Audit-ready by default** | Every automated action cites its governing rule; every AI-enriched record routes to Gold or Review with a stated reason |
-| **Owned end to end** | Designed, built, tested, deployed, and monitored all four pipelines below |
+| **Deterministic first, AI where it earns its cost** | Rules resolve ~85% of claims with no model call; the LLM takes only the ambiguous and high-value cases, at $0.0119 per claim measured live |
+| **Impact proven against a control** | A 10% holdout arm measures lift against a baseline instead of asserting it; drift monitoring trips a kill-switch when results degrade |
+| **Audit-ready by design** | Every automated action records the rule behind it; every AI output is cross-checked and routed to trusted or review with a stated reason |
+| **Production discipline** | 600+ automated tests · CI and CodeQL on every repo · idempotent MERGE loads · dead-letter queue with durable quarantine |
+| **End-to-end ownership** | Design, build, testing, deployment, and monitoring on all four pipelines below |
 
 ---
 
