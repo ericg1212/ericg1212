@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Eric Grynspan, Data Engineer who owns the pipeline end to end: healthcare claims and financial data, production since 2017." width="100%" />
+<img src="assets/banner.png" alt="Eric B. Grynspan, Data Engineer who owns the pipeline end to end: healthcare claims and financial data, production since 2017." width="100%" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Eric%20Grynspan-0A66C2?style=flat-square)](https://www.linkedin.com/in/ericgrynspan/) [![Site](https://img.shields.io/badge/Site-ericg1212.github.io-1f2937?style=flat-square)](https://ericg1212.github.io/)
 
