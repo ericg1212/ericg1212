@@ -10,15 +10,15 @@
 
 I build data pipelines from ingestion through controls, tests, and monitoring, with production experience across healthcare and finance. At Siemens I ran the financial ETL behind month-end reporting and cut it from 4-6 hours to 30 minutes.
 
-### How I work
+### Engineering highlights
 
 | | |
 |:--|:--|
-| **Deterministic first, AI where it earns its cost** | Rules resolve ~85% of claims with no model call; the LLM takes only the ambiguous and high-value cases, at $0.0119 per claim measured live |
-| **Impact proven against a control** | A 10% holdout arm measures lift against a baseline instead of asserting it; drift monitoring trips a kill-switch when results degrade |
-| **Audit-ready by design** | Every automated action records the rule behind it; every AI output is cross-checked and routed to trusted or review with a stated reason |
-| **Production discipline** | 600+ automated tests · CI and CodeQL on every repo · idempotent MERGE loads · dead-letter queue with durable quarantine |
-| **End-to-end ownership** | Design, build, testing, deployment, and monitoring on all four pipelines below |
+| **Rules before AI** | Rules resolve ~85% of claims with no model call; the LLM takes only the ambiguous and high-value cases, at $0.0119 per claim measured live |
+| **Measured results** | A 10% holdout arm measures lift against a baseline instead of asserting it; drift monitoring trips a kill-switch when results degrade |
+| **Audit trail** | Every automated action records the rule behind it; every AI output is cross-checked and routed to trusted or review with a stated reason |
+| **Testing and CI** | 600+ automated tests · CI and CodeQL on every repo · idempotent MERGE loads · dead-letter queue with durable quarantine |
+| **End-to-end delivery** | Design, build, testing, deployment, and monitoring on all four pipelines below |
 
 ---
 
