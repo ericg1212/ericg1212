@@ -14,7 +14,7 @@ I build data pipelines from ingestion through controls, tests, and monitoring, w
 
 | | |
 |:--|:--|
-| **Rules before AI** | Rules resolve ~85% of claims with no model call; the LLM takes only the ambiguous and high-value cases, at $0.0119 per claim measured live |
+| **Rules before AI** | Rules resolve ~85% of claims with no model call; the LLM takes only the ambiguous and high-value cases, at 1.19¢ per claim measured live |
 | **Measured results** | A 10% holdout arm measures lift against a baseline instead of asserting it; drift monitoring trips a kill-switch when results degrade |
 | **Audit trail** | Every automated action records the rule behind it; every AI output is cross-checked and routed to trusted or review with a stated reason |
 | **Testing and CI** | 700+ automated tests · CI and CodeQL on every repo · idempotent MERGE loads · dead-letter queue with durable quarantine |
@@ -46,7 +46,7 @@ I build data pipelines from ingestion through controls, tests, and monitoring, w
 | | |
 |:--|:--|
 | **Result** | A deterministic rules gate clears ~85% of claims with no LLM call; Claude tool-use handles the rest, and every action is audit-logged |
-| **Proof** | 10% holdout control arm · intervention vs. control lift · $0.0119/claim measured live · 316 tests · CI green |
+| **Proof** | 10% holdout control arm · intervention vs. control lift · 1.19¢/claim measured live · 316 tests · CI green |
 | **Stack** | Apache Kafka (KRaft) · LLM tool-use · Snowflake · dbt · Dagster · Python |
 
 #### [Denied: Healthcare Claims Intelligence Pipeline](https://github.com/ericg1212/healthcare-claims-pipeline)
@@ -79,15 +79,3 @@ I build data pipelines from ingestion through controls, tests, and monitoring, w
 | **Proof** | 184 pytest tests · moto AWS mocking · GitHub Actions CI/CD · Terraform IaC |
 | **Stack** | Airflow · S3 (Parquet/Snappy) · Glue · Athena · Power BI · Terraform |
 
----
-
-### Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square)
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Dagster](https://img.shields.io/badge/Dagster-4F4FE6?style=flat-square)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
