@@ -46,7 +46,7 @@ I build data pipelines from ingestion through controls, tests, and monitoring, w
 | | |
 |:--|:--|
 | **Result** | A deterministic rules gate clears ~85% of claims with no LLM call; Claude tool-use handles the rest, and every action is audit-logged |
-| **Proof** | 10% holdout control arm · intervention vs. control lift · 1.19¢/claim measured live · 316 tests · CI green |
+| **Proof** | Rules check p99 under 0.01 ms · 1.19¢/claim measured live · 10% holdout control arm · 316 tests · CI green |
 | **Stack** | Apache Kafka (KRaft) · LLM tool-use · Snowflake · dbt · Dagster · Python |
 
 #### [Denied: Healthcare Claims Intelligence Pipeline](https://github.com/ericg1212/healthcare-claims-pipeline)
@@ -66,7 +66,7 @@ I build data pipelines from ingestion through controls, tests, and monitoring, w
 | | |
 |:--|:--|
 | **Result** | 26K source rows across 226 patients · 100% of judged records routed with a stated reason · 13 rule checks |
-| **Proof** | LLM-as-Judge blind audit · confidence-threshold routing · prompt caching |
+| **Proof** | 131 tests · LLM-as-Judge blind audit · confidence-threshold routing · prompt caching |
 | **Stack** | FHIR R4 · Python · Snowflake · dbt · Dagster · LLM API · Pydantic |
 
 #### [Sharpe Premium: Own the Model, Own the Returns](https://github.com/ericg1212/sharpe-premium-pipeline)
@@ -75,7 +75,7 @@ I build data pipelines from ingestion through controls, tests, and monitoring, w
 
 | | |
 |:--|:--|
-| **Result** | Airflow pipelines feed market prices, SEC 10-K filings, and FRED macro data into a Power BI dashboard |
+| **Result** | +92% Sharpe premium for companies that build their own AI (directional) · 5 Airflow DAGs feed market prices, SEC 10-K filings, and FRED macro data into Power BI |
 | **Proof** | 184 pytest tests · moto AWS mocking · GitHub Actions CI/CD · Terraform IaC |
 | **Stack** | Airflow · S3 (Parquet/Snappy) · Glue · Athena · Power BI · Terraform |
 
