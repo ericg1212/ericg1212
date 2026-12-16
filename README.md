@@ -56,7 +56,7 @@ I build data pipelines from ingestion through controls, tests, and monitoring, w
 | | |
 |:--|:--|
 | **Result** | 257K denied claims sorted by cause · $1.2M+ systematic denied amount (modeled) · 51.9% denial rate across 495K claims |
-| **Proof** | 12 dbt models · 73 dbt tests · RAW → staging → mart in Snowflake |
+| **Proof** | 12 dbt models · 113 tests · RAW → staging → mart in Snowflake |
 | **Stack** | Synthea FHIR R4 · Python · Snowflake · dbt · Dagster |
 
 #### [Trust but Verify: Clinical AI Governance Engine](https://github.com/ericg1212/ai-healthcare-pipeline)
@@ -65,7 +65,7 @@ I build data pipelines from ingestion through controls, tests, and monitoring, w
 
 | | |
 |:--|:--|
-| **Result** | 26K source rows across 226 patients · 6 enrichment categories · 13 rule checks |
+| **Result** | 26K source rows across 226 patients · 100% of judged records routed with a stated reason · 13 rule checks |
 | **Proof** | LLM-as-Judge blind audit · confidence-threshold routing · prompt caching |
 | **Stack** | FHIR R4 · Python · Snowflake · dbt · Dagster · LLM API · Pydantic |
 
