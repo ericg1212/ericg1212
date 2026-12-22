@@ -14,7 +14,7 @@ I build data pipelines from ingestion through controls, tests, and monitoring, w
 
 | | |
 |:--|:--|
-| **Rules before AI** | Rules resolve ~85% of claims with no model call; the LLM takes only the ambiguous and high-value cases, at 1.19¢ per claim measured live |
+| **Rules before AI** | Rules resolve 87% of claims with no model call in a stress mix with 35% injected violations; the LLM takes only the ambiguous and high-value cases, at 1.19¢ per claim measured live |
 | **Measured results** | A 10% holdout arm measures lift against a baseline instead of asserting it; drift monitoring trips a kill-switch when results degrade |
 | **Audit trail** | Every automated action records the rule behind it; every AI output is cross-checked and routed to trusted or review with a stated reason |
 | **Testing and CI** | 700+ automated tests · CI and CodeQL on every repo · idempotent MERGE loads · dead-letter queue with durable quarantine |
@@ -29,7 +29,7 @@ I build data pipelines from ingestion through controls, tests, and monitoring, w
 <table>
 <tr>
 <td width="50%"><a href="https://github.com/ericg1212/agentic-rcm-pipeline"><img src="assets/cleared.png" alt="Cleared: stops claim denials before submission" /></a></td>
-<td width="50%"><a href="https://github.com/ericg1212/healthcare-claims-pipeline"><img src="assets/denied.png" alt="Denied: finds which denied claims are fixable" /></a></td>
+<td width="50%"><a href="https://github.com/ericg1212/healthcare-claims-pipeline"><img src="assets/denied.png" alt="Denied: shows why insurers deny claims, from CMS data" /></a></td>
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/ericg1212/ai-healthcare-pipeline"><img src="assets/trust.png" alt="Trust but Verify: makes AI-enriched clinical records auditable" /></a></td>
@@ -37,26 +37,26 @@ I build data pipelines from ingestion through controls, tests, and monitoring, w
 </tr>
 </table>
 
-> Cleared stops denials before submission &nbsp;→&nbsp; Denied finds which past denials are fixable &nbsp;→&nbsp; Trust but Verify governs the AI that touches the records
+> Cleared stops denials before submission &nbsp;→&nbsp; Denied shows why claims get denied, from CMS data &nbsp;→&nbsp; Trust but Verify governs the AI that touches the records
 
 #### [Cleared: Agentic RCM Prevention Pipeline](https://github.com/ericg1212/agentic-rcm-pipeline)
 
 > Streams claims through a deterministic rules gate before submission; an LLM handles only the edge cases, and every action is audit-logged with the rule behind it.
 
 <table width="100%">
-<tr><td width="90" valign="top"><b>Result</b></td><td width="1000">A deterministic rules gate clears ~85% of claims with no LLM call; Claude tool-use handles the rest, and every action is audit-logged</td></tr>
-<tr><td width="90" valign="top"><b>Proof</b></td><td width="1000">Rules check p99 under 0.01 ms · 1.19¢/claim measured live · 10% holdout control arm · 316 tests · CI green</td></tr>
+<tr><td width="90" valign="top"><b>Result</b></td><td width="1000">A deterministic rules gate resolves 87% of claims with no LLM call in a 35% violation stress mix; Claude tool-use handles the rest, and every action is audit-logged</td></tr>
+<tr><td width="90" valign="top"><b>Proof</b></td><td width="1000">Rules check p99 under 0.01 ms · 1.19¢/claim measured live · 10% holdout control arm · 324 tests · CI green</td></tr>
 <tr><td width="90" valign="top"><b>Stack</b></td><td width="1000">Apache Kafka (KRaft) · LLM tool-use · Snowflake · dbt · Dagster · Python</td></tr>
 </table>
 
 #### [Denied: Healthcare Claims Intelligence Pipeline](https://github.com/ericg1212/healthcare-claims-pipeline)
 
-> Separates denials with a fixable upstream cause from the catch-all bucket, so teams fix root causes instead of reworking claims one at a time.
+> Shows why insurers deny marketplace claims, using CMS data on 534M claims. Process reasons outnumber medical necessity more than 5 to 1.
 
 <table width="100%">
-<tr><td width="90" valign="top"><b>Result</b></td><td width="1000">257K denied claims sorted by cause · $1.2M+ systematic denied amount (modeled) · 51.9% denial rate across 495K claims</td></tr>
-<tr><td width="90" valign="top"><b>Proof</b></td><td width="1000">12 dbt models · 113 tests · RAW → staging → mart in Snowflake</td></tr>
-<tr><td width="90" valign="top"><b>Stack</b></td><td width="1000">Synthea FHIR R4 · Python · Snowflake · dbt · Dagster</td></tr>
+<tr><td width="90" valign="top"><b>Result</b></td><td width="1000">15.7% of in-network claims denied across 135 insurers · administrative, referral and eligibility are 37% of reported reasons, medical necessity 6.5%</td></tr>
+<tr><td width="90" valign="top"><b>Proof</b></td><td width="1000">15 dbt models · 138 tests · source file pinned by SHA-256 · published totals tested in CI</td></tr>
+<tr><td width="90" valign="top"><b>Stack</b></td><td width="1000">CMS public data · Python · dbt · Snowflake · Dagster · FHIR R4</td></tr>
 </table>
 
 #### [Trust but Verify: Clinical AI Governance Engine](https://github.com/ericg1212/ai-healthcare-pipeline)
