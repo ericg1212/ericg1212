@@ -33,7 +33,7 @@ I build data pipelines from ingestion through controls, tests, and monitoring, w
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/ericg1212/ai-healthcare-pipeline"><img src="assets/trust.png" alt="Trust but Verify: no AI output passes unchecked; 166 judged records, 24 checks, 131 tests" /></a></td>
-<td width="50%"><a href="https://github.com/ericg1212/sharpe-premium-pipeline"><img src="assets/sharpe.png" alt="Sharpe Premium: five Airflow pipelines, one tested data lake; 184 automated tests, AI builders beat AI buyers by 92% on average Sharpe ratio (1.77 vs. 0.92) and legacy software by 6.5x (1.77 vs. 0.27)" /></a></td>
+<td width="50%"><a href="https://github.com/ericg1212/sharpe-premium-pipeline"><img src="assets/sharpe.png" alt="Sharpe Premium: five Airflow pipelines, one tested data lake; 184 automated tests, AI builders beat AI renters by 92% on average Sharpe ratio (1.77 vs. 0.92) and legacy software by 6.5x (1.77 vs. 0.27)" /></a></td>
 </tr>
 </table>
 
@@ -74,7 +74,7 @@ I build data pipelines from ingestion through controls, tests, and monitoring, w
 > Five Airflow DAGs load market, SEC filing, and macro data into a partitioned S3 lake, queried through Glue and Athena and surfaced in Power BI.
 
 <table width="100%">
-<tr><td width="90" valign="top"><b>Result</b></td><td width="1000">184 automated tests across five Airflow pipelines covering stock prices, SEC filings and economic data · Directional finding: AI builders beat AI buyers by 92% on average Sharpe ratio (1.77 vs. 0.92) over three years of market data</td></tr>
+<tr><td width="90" valign="top"><b>Result</b></td><td width="1000">184 automated tests across five Airflow pipelines covering stock prices, SEC filings and economic data · Directional finding: AI builders beat AI renters by 92% on average Sharpe ratio (1.77 vs. 0.92) over three years of market data</td></tr>
 <tr><td width="90" valign="top"><b>Proof</b></td><td width="1000">pytest · moto AWS mocking · GitHub Actions CI/CD · Terraform IaC</td></tr>
 <tr><td width="90" valign="top"><b>Stack</b></td><td width="1000">Airflow · S3 (Parquet/Snappy) · Glue · Athena · Power BI · Terraform</td></tr>
 </table>
