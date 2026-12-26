@@ -44,7 +44,7 @@ I build data pipelines from ingestion through controls, tests, and monitoring, w
 > Streams claims through a deterministic rules gate before submission; an LLM handles only the edge cases, and every action is audit-logged with the rule behind it.
 
 <table width="100%">
-<tr><td width="90" valign="top"><b>Result</b></td><td width="1000">Rules settle 87% of claims with no LLM call in a 35% violation stress mix · Claude judges the rest at about 1.5¢ each, measured live</td></tr>
+<tr><td width="90" valign="top"><b>Result</b></td><td width="1000">Rules resolve 87% of claims with no LLM call in a 35% violation stress mix · Claude judges the rest at about 1.5¢ each, measured live</td></tr>
 <tr><td width="90" valign="top"><b>Proof</b></td><td width="1000">Rules check p99 under 0.01 ms · right rule applied on 96% of 300 test claims, graded by a second AI · 10% holdout control arm · 324 tests · CI green</td></tr>
 <tr><td width="90" valign="top"><b>Stack</b></td><td width="1000">Apache Kafka (KRaft) · LLM tool-use · Snowflake · dbt · Dagster · Python</td></tr>
 </table>
