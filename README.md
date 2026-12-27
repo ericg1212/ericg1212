@@ -32,7 +32,7 @@ I build data pipelines from ingestion through controls, tests, and monitoring, w
 <td width="50%"><a href="https://github.com/ericg1212/healthcare-claims-pipeline"><img src="assets/denied.png" alt="Denied: a 102x overcount, caught and fixed; 534M claims, 83.9M denied (15.7%)" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/ericg1212/ai-healthcare-pipeline"><img src="assets/trust.png" alt="Trust but Verify: no AI output passes unchecked; 166 judged records, 24 checks, 131 tests" /></a></td>
+<td width="50%"><a href="https://github.com/ericg1212/ai-healthcare-pipeline"><img src="assets/trust.png" alt="Trust but Verify: AI output, checked two ways; 166 judged records, 37 checks, 131 tests" /></a></td>
 <td width="50%"><a href="https://github.com/ericg1212/sharpe-premium-pipeline"><img src="assets/sharpe.png" alt="Sharpe Premium: five Airflow pipelines, one tested data lake; 184 automated tests, AI builders beat AI renters by 92% on average Sharpe ratio (1.77 vs. 0.92) and legacy software by 6.5x (1.77 vs. 0.27)" /></a></td>
 </tr>
 </table>
