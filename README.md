@@ -14,7 +14,7 @@ I build data pipelines from ingestion through controls, tests, and monitoring, w
 
 | | |
 |:--|:--|
-| **Rules before AI** | Rules resolve 87% of claims with no model call in a stress mix with 35% injected violations; the LLM takes only the ambiguous and high-value cases, at about 1.5¢ per claim measured live |
+| **Rules before AI** | Rules resolve 93% of claims with no model call at 20% injected errors; the LLM takes only the ambiguous and high-value cases, at about 1.5¢ per claim measured live |
 | **Measured results** | A 10% holdout arm is built to measure lift, and none is claimed until it does; drift monitoring trips a kill-switch when denial rates shift |
 | **Audit trail** | Every model-scored claim gets an audit record; AI output is cross-checked and routed to trusted or review with a stated reason |
 | **Testing and CI** | 700+ automated tests · CI and CodeQL on every repo · idempotent MERGE loads · dead-letter queue with durable quarantine |
@@ -28,7 +28,7 @@ I build data pipelines from ingestion through controls, tests, and monitoring, w
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/ericg1212/agentic-rcm-pipeline"><img src="assets/cleared.png" alt="Cleared: checks claims before submission; 87% resolved by rules, 1.5 cents per claim sent to AI, 324 tests" /></a></td>
+<td width="50%"><a href="https://github.com/ericg1212/agentic-rcm-pipeline"><img src="assets/cleared.png" alt="Cleared: checks claims before submission; 93% resolved by rules at 20% injected errors, 1.5 cents per claim sent to AI, 324 tests" /></a></td>
 <td width="50%"><a href="https://github.com/ericg1212/healthcare-claims-pipeline"><img src="assets/denied.png" alt="Denied: a 102x overcount, caught and fixed; 534M claims, 83.9M denied (15.7%)" /></a></td>
 </tr>
 <tr>
@@ -44,7 +44,7 @@ I build data pipelines from ingestion through controls, tests, and monitoring, w
 > Streams claims through a deterministic rules gate before submission; an LLM handles only the edge cases, and every model-scored claim gets an audit record. Tested on generated claims.
 
 <table width="100%">
-<tr><td width="90" valign="top"><b>Result</b></td><td width="1000">Rules resolve 87% of claims with no LLM call in a 35% violation stress mix · an AI model judges the rest at about 1.5¢ each, measured live</td></tr>
+<tr><td width="90" valign="top"><b>Result</b></td><td width="1000">Rules resolve 93% of claims with no LLM call at 20% injected errors · an AI model judges the rest at about 1.5¢ each, measured live</td></tr>
 <tr><td width="90" valign="top"><b>Proof</b></td><td width="1000">Rules check p99 under 0.01 ms · right rule applied on 96% of 300 test claims, all five quality criteria met on 60%, graded by a second AI · 10% holdout arm built in · 324 tests · CI green</td></tr>
 <tr><td width="90" valign="top"><b>Stack</b></td><td width="1000">Apache Kafka (KRaft) · LLM tool-use · Snowflake · dbt · Dagster · Python</td></tr>
 </table>
